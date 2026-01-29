@@ -1,0 +1,7 @@
+# Run the following commands in terminal one by one to install
+
+pip install langchain langchain-community
+pip install sentence-transformers
+pip install google-search-results
+pip install faiss-cpu
+pip install python-dotenv
